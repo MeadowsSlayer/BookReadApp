@@ -51,3 +51,7 @@ D:\PetProjects\BookRead\BookReadApp\BookReadApp\bin\Debug\icons\opened_book_icon
 D:\PetProjects\BookRead\BookReadApp\BookReadApp\bin\Debug\icons\book_covers\Life,_The_Universe_and_Everything_cover.jpg
 D:\PetProjects\BookRead\BookReadApp\BookReadApp\bin\Debug\icons\book_covers\RestaurantAtTheEndOfTheUniverse.jpg
 D:\PetProjects\BookRead\BookReadApp\BookReadApp\bin\Debug\icons\book_covers\SoLongAndThanksForAllTheFish.jpg
+D:\PetProjects\BookRead\BookReadApp\BookReadApp\bin\Debug\icons\star_icon.png
+D:\PetProjects\BookRead\BookReadApp\BookReadApp\obj\Debug\BookReadApp.Pages.BookPage.resources
+D:\PetProjects\BookRead\BookReadApp\BookReadApp\bin\Debug\icons\star_icon_empty.png
+D:\PetProjects\BookRead\BookReadApp\BookReadApp\bin\Debug\icons\star_icon_gold.png

@@ -104,6 +104,12 @@
     <Compile Include="MainAppPage.Designer.cs">
       <DependentUpon>MainAppPage.cs</DependentUpon>
     </Compile>
+    <Compile Include="Pages\BookPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pages\BookPage.Designer.cs">
+      <DependentUpon>BookPage.cs</DependentUpon>
+    </Compile>
     <Compile Include="Pages\HomePage.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -138,6 +144,9 @@
     </Compile>
     <EmbeddedResource Include="MainAppPage.resx">
       <DependentUpon>MainAppPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pages\BookPage.resx">
+      <DependentUpon>BookPage.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Pages\HomePage.resx">
       <DependentUpon>HomePage.cs</DependentUpon>
@@ -200,10 +209,15 @@
     <Content Include="icons\opened_book_icon_white.png">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </Content>
-    <Content Include="Pages\icons\blank_book_cover.jpg" />
-    <Content Include="Pages\icons\book_covers\81BbVc2uRIL._AC_UF894,1000_QL80_.jpg" />
-    <Content Include="Pages\icons\opened_book_icon.png" />
-    <Content Include="Pages\icons\opened_book_icon_white.png" />
+    <Content Include="icons\star_icon.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="icons\star_icon_empty.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="icons\star_icon_gold.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">

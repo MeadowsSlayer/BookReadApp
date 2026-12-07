@@ -125,7 +125,6 @@
             this.Controls.Add(this.book_cover_image);
             this.Name = "BookRowHome";
             this.Size = new System.Drawing.Size(660, 256);
-            this.Load += new System.EventHandler(this.BookRowHome_Load);
             ((System.ComponentModel.ISupportInitialize)(this.book_cover_image)).EndInit();
             this.tableLayoutPanel1.ResumeLayout(false);
             this.tableLayoutPanel1.PerformLayout();

@@ -9,6 +9,7 @@ namespace BookReadApp
 {
     internal static class Program
     {
+        static public MainAppPage main_app_page = null;
         /// <summary>
         /// Главная точка входа для приложения.
         /// </summary>

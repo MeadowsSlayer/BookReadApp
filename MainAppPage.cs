@@ -17,6 +17,8 @@ namespace BookReadApp
         {
             InitializeComponent();
             home_button_Click(null, null);
+
+            Program.main_app_page = this;
         }
 
         public void loadform(Object Form)

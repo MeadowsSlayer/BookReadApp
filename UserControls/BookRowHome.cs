@@ -1,4 +1,5 @@
-﻿using System;
+﻿using BookReadApp.Pages;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -18,14 +19,14 @@ namespace BookReadApp.UserControls
             InitializeComponent();
         }
 
-        private void BookRowHome_Load(object sender, EventArgs e)
-        {
-
-        }
-
         private void more_button_Click(object sender, EventArgs e)
         {
-
+            if (Program.main_app_page != null)
+            {
+                BookPage new_form = new BookPage();
+                new_form.book_id = book_id;
+                Program.main_app_page.loadform(new_form);
+            }
         }
 
         public void set_row_data(int id, string book_name, string book_author, string book_desc, string book_cover)
